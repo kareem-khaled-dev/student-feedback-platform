@@ -25,6 +25,30 @@ yarn-error.log
 
 
 final-service-request.md
-CLAUDE.md
+
+# AI / agent tooling
 AGENTS.md
+agents.md
+CLAUDE.md
+claude.md
+GEMINI.md
+gemini.md
 /.agents
+/.agents/
+/agents
+/agents/
+/.codex
+/.codex/
+/codex
+/codex/
+/.claude
+/.claude/
+/claude
+/claude/
+/.github
+/.github/
+/.cursor
+/.cursor/
+/.windsurf
+/.windsurf/
+/.mcp.json
